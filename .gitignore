@@ -1,7 +1,4 @@
-node_modules/
-dist/
-.npm-cache/
 .DS_Store
-.freebuff/
-server/data/
-/docs/
+__pycache__/
+*.log
+assets/cube3d/*/raw/
